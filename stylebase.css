@@ -1,0 +1,152 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    background-color: #FAFAFA;
+}
+/* Header styles */
+.head{
+    display: flex;
+    max-width: 414px;
+    align-items: center;
+    justify-content: space-between;
+    padding: .625em ;
+    margin-left: .625em;
+
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 100%;
+    font-style: bold;
+    cursor: pointer;
+}
+
+.blogs{
+    display: grid;
+    grid-template-columns: 1fr ;
+    gap: 1.25em;
+    padding: 0 1.25em;
+    margin-bottom: 2em;
+    max-width: 374px;
+    margin: 0 auto;
+}
+
+
+
+/* common styles between pages */
+.intro h1{
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 108%;
+    height: 72px;
+    margin: 0;
+    
+}
+time{
+    font-size: 0.75rem;
+}
+/* common styles between pages(recent post and blogs */
+.images{
+    max-width: 100%;
+    height: 232px;
+    border-radius: 3px;
+    object-fit: cover;
+    margin-bottom: .625em;
+}
+
+.blog-content time{
+    font-size:.885rem;
+    opacity: 0.85;
+}
+
+.blog-content h2{
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 108%;
+    font-style: bold;
+    margin: 0;
+    color: #141414;
+    margin-bottom: 0;
+}
+
+.blog-content p{
+    font-size: 1rem;
+    line-height: 125%;
+    margin-top: .5em;
+    color: #505050;
+    height: 80px;
+    width: 100%;
+
+}
+.blog-content time ,
+.blog-content p{
+    font-weight: 400;
+}
+
+.Recent{
+    font-size: 1rem;
+    margin: 1.5em auto;
+    text-align: center;
+}
+
+/* footer styles */
+footer{
+    background-color: #202020;
+    color: white;
+    text-align: center;
+    padding: 1.25em;
+    font-size: 0.75rem;
+}
+
+/* media queries for larger screens */
+@media (min-width: 600px) {
+    .head , footer{
+       max-width:1085px;
+        height: 83px;
+        margin: 0 auto;
+    }
+    
+    .images{
+        max-width:309px;
+        width: 100%;
+        height: 232px;
+        border-radius: 3px;
+        object-fit: cover;
+    }
+
+    .Recent{
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin: 2em auto;
+        text-align: center;
+    }
+
+    .recent-blogs{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5em;
+        padding: 0 1.25em;
+        max-width: 979px;
+        width: 100%;
+        margin: 2em auto 4em auto;
+
+    }
+    
+
+}
+
